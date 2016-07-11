@@ -138,13 +138,13 @@ In the tank are 2 float switches, 2 AWC pumps. On the right side (free space) of
 
 #Water flow & physical diagram
 
-![Water flow](Water flow.png)
+![](https://github.com/aquamonitor/Aquamonitor/blob/master/Water%20flow.png)
 
 Note: The tube from RO/DI to the Sump can be derived temporarily toward the AWC tank to refill it when needed, hence the dashed line.
 
 #Wiring diagram
 
-![Wiring diagram](Wiring Diagram.png)
+![](https://github.com/aquamonitor/Aquamonitor/blob/master/Wiring%20Diagram.png)
 
 Electrovalve: The brown wire from the main power plug is connected to the central pin of the relay, the blue one of main power plug goes to the yellow/brown wire of the valve. Warning, this wire diagram is only for this precise pump model and maybe has to be adapted for another pump. The wiring of the pump itself is brown wire on the “closed by default” pin of the 220 side of the relay, the blue wire goes to the “open by default” pin of the 220V side of the relay.
 
